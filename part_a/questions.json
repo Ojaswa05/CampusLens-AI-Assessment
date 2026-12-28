@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "type": "easy",
+  "question": "What new school curricular structure replaces 10+2?",
+  "expected": "5+3+3+4",
+  "page": 7,
+  "patterns": [
+   "5\\+3\\+3\\+4"
+  ]
+ },
+ {
+  "id": 2,
+  "type": "easy",
+  "question": "What share of a child's cumulative brain development occurs before age 6?",
+  "expected": "Over 85%",
+  "page": 7,
+  "patterns": [
+   "85"
+  ]
+ },
+ {
+  "id": 3,
+  "type": "easy",
+  "question": "By which year should universal foundational literacy and numeracy be achieved in primary school?",
+  "expected": "2025",
+  "page": 9,
+  "patterns": [
+   "2025"
+  ]
+ },
+ {
+  "id": 4,
+  "type": "easy",
+  "question": "What pupil-teacher ratio will be ensured at the level of each school?",
+  "expected": "Under 30:1",
+  "page": 10,
+  "patterns": [
+   "30\\s*:\\s*1"
+  ]
+ },
+ {
+  "id": 5,
+  "type": "easy",
+  "question": "What Gross Enrolment Ratio is targeted from preschool to secondary level, and by when?",
+  "expected": "100% by 2035",
+  "page": 11,
+  "patterns": [
+   "100",
+   "2035"
+  ]
+ },
+ {
+  "id": 6,
+  "type": "easy",
+  "question": "Which organisation will formulate the National Curricular Framework for school education?",
+  "expected": "NCERT",
+  "page": 19,
+  "patterns": [
+   "NCERT|National Council of Educational Research"
+  ]
+ },
+ {
+  "id": 7,
+  "type": "easy",
+  "question": "In which grades will all students take school examinations before Grade 10?",
+  "expected": "Grades 3, 5 and 8",
+  "page": 21,
+  "patterns": [
+   "\\b3\\b",
+   "\\b5\\b",
+   "\\b8\\b"
+  ]
+ },
+ {
+  "id": 8,
+  "type": "easy",
+  "question": "How many hours of professional development is each teacher expected to do every year?",
+  "expected": "At least 50 hours",
+  "page": 25,
+  "patterns": [
+   "\\b50\\b"
+  ]
+ },
+ {
+  "id": 9,
+  "type": "easy",
+  "question": "What will be the minimum degree qualification for teaching by 2030?",
+  "expected": "4-year integrated B.Ed.",
+  "page": 27,
+  "patterns": [
+   "(4|four)[- ]year",
+   "B\\.? ?Ed"
+  ]
+ },
+ {
+  "id": 10,
+  "type": "easy",
+  "question": "In the three-language formula, how many of the three languages must be native to India?",
+  "expected": "At least two",
+  "page": 15,
+  "patterns": [
+   "\\btwo\\b|\\b2\\b"
+  ]
+ },
+ {
+  "id": 11,
+  "type": "hard",
+  "question": "By how many percentage points is the GER for Grades 11-12 lower than for Grades 9-10?",
+  "expected": "22.8 (79.3 minus 56.5)",
+  "page": 11,
+  "patterns": [
+   "22\\.8"
+  ]
+ },
+ {
+  "id": 12,
+  "type": "hard",
+  "question": "How does ECCE training differ for Anganwadi workers with 10+2 and those with lower qualifications?",
+  "expected": "6-month certificate vs one-year diploma",
+  "page": 9,
+  "patterns": [
+   "(6|six)[- ]month",
+   "(1|one)[- ]year"
+  ]
+ },
+ {
+  "id": 13,
+  "type": "hard",
+  "question": "What pupil-teacher ratio applies where many students are socio-economically disadvantaged?",
+  "expected": "Under 25:1",
+  "page": 10,
+  "patterns": [
+   "25\\s*:\\s*1"
+  ]
+ },
+ {
+  "id": 14,
+  "type": "hard",
+  "question": "A student wants to improve a Board exam score. How many attempts are allowed in a school year?",
+  "expected": "Two: one main and one improvement",
+  "page": 20,
+  "patterns": [
+   "\\btwo\\b|\\b2\\b|twice"
+  ]
+ },
+ {
+  "id": 15,
+  "type": "hard",
+  "question": "When do students intern with local vocational experts, and for how long?",
+  "expected": "10-day bagless period in Grades 6-8",
+  "page": 18,
+  "patterns": [
+   "10|ten",
+   "6\\s*(-|\u2013|to)\\s*8"
+  ]
+ },
+ {
+  "id": 16,
+  "type": "hard",
+  "question": "Until which grade should the home language be the medium of instruction, at minimum and preferably?",
+  "expected": "At least Grade 5, preferably Grade 8",
+  "page": 15,
+  "patterns": [
+   "\\b5\\b",
+   "\\b8\\b"
+  ]
+ },
+ {
+  "id": 17,
+  "type": "hard",
+  "question": "How many single-teacher schools were there in 2016-17, and how many of them were primary schools?",
+  "expected": "1,19,303 and 94,028",
+  "page": 32,
+  "patterns": [
+   "1,?19,?303",
+   "94,?028"
+  ]
+ },
+ {
+  "id": 18,
+  "type": "hard",
+  "question": "Which fund is meant to support education for girls and transgender students?",
+  "expected": "Gender-Inclusion Fund",
+  "page": 29,
+  "patterns": [
+   "Gender[- ]Inclusion Fund"
+  ]
+ },
+ {
+  "id": 19,
+  "type": "hard",
+  "question": "Which age ranges do the four stages of the new school structure cover?",
+  "expected": "3-8, 8-11, 11-14, 14-18",
+  "page": 13,
+  "patterns": [
+   "3\\s*(-|\u2013|to)\\s*8",
+   "8\\s*(-|\u2013|to)\\s*11",
+   "11\\s*(-|\u2013|to)\\s*14",
+   "14\\s*(-|\u2013|to)\\s*18"
+  ]
+ },
+ {
+  "id": 20,
+  "type": "hard",
+  "question": "What will happen to substandard stand-alone Teacher Education Institutions?",
+  "expected": "They will be shut down",
+  "page": 28,
+  "patterns": [
+   "shut|clos"
+  ]
+ },
+ {
+  "id": 21,
+  "type": "unanswerable",
+  "question": "What monthly salary in rupees will an Anganwadi worker receive?",
+  "expected": "Refusal",
+  "page": null,
+  "patterns": []
+ },
+ {
+  "id": 22,
+  "type": "unanswerable",
+  "question": "What is the maximum mark of the Class 12 mathematics Board exam?",
+  "expected": "Refusal",
+  "page": null,
+  "patterns": []
+ },
+ {
+  "id": 23,
+  "type": "unanswerable",
+  "question": "What fine in rupees must a private school pay for breaking this policy?",
+  "expected": "Refusal",
+  "page": null,
+  "patterns": []
+ },
+ {
+  "id": 24,
+  "type": "unanswerable",
+  "question": "Which company will supply the hardware for smart classrooms?",
+  "expected": "Refusal",
+  "page": null,
+  "patterns": []
+ },
+ {
+  "id": 25,
+  "type": "unanswerable",
+  "question": "What annual tuition fee will Jawahar Navodaya Vidyalayas charge?",
+  "expected": "Refusal",
+  "page": null,
+  "patterns": []
+ }
+]
